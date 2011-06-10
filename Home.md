@@ -1,1 +1,1 @@
-Welcome to the code-standards wiki!
+Hi, to the Isobar Code Standards wiki!
