@@ -1,3 +1,7 @@
+## Update (June 2012)
+
+    **Just a quick note that this is a small bit out of date. Stay tuned for updates.**
+
 1. Isobar North America
 2. Front-end Code Standards & Best Practices
 
