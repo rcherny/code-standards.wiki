@@ -4,6 +4,8 @@ A broad, and (hopefully evolving) set of general information regarding Front End
 
 > Some of this may end up referenced in the next generation version of our coding guidelines (TBD).
 
+Please contact us for corrections or additions.
+
 # HTML5
 
 "HTML5" is a highly misused term. There is the marketing angle and the technical angle. People and organizations say that they want "HTML5" but sometimes have no idea what they mean, or that what they really mean is that they want new features based on:
