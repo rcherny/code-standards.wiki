@@ -1,4 +1,6 @@
-A broad and (hopefully evolving - actually looking at some ways to better maintain a list such as this) set of useful links and general information regarding Front End Engineering (F2E) at Roundarch Isobar. Some of this may end up referenced in the next generation version of our coding guidelines (TBD).
+# Useful Front End Engineering Resources
+
+A broad, and (hopefully evolving - actually looking at some ways to better maintain a list such as this) set of useful links and general information regarding Front End Engineering (F2E) at Roundarch Isobar. Some of this may end up referenced in the next generation version of our coding guidelines (TBD).
 
 # HTML5
 
@@ -6,7 +8,7 @@ A broad and (hopefully evolving - actually looking at some ways to better mainta
 
 Call it the HTML5 family, whatever you want to call it, it's the stuff driving the new wave of browser-based innovation coming from Mozilla, Google, Apple, Opera, and yes, even Microsoft (IE10 is going to support HTML5 and it's related technology in very compelling ways).
 
-The JavaScript angle is incredibly important because as browsers JavaScript engines have gotten faster the browser manufacturers and Front End Engineers (F2E) have pushed limits and begun to exploit the API's that are available to do some amazing things.
+The JavaScript (JS) angle is incredibly important because as browsers JavaScript engines have gotten faster the browser manufacturers and Front End Engineers (F2E) have pushed limits and begun to exploit the API's that are available to do some amazing things. Please see the JS section below.
 
 ## HTML5 Really Defined
 
@@ -20,12 +22,16 @@ And from (formerly) Isobar's own Rob Larsen:
 
 ## Features, In General
 
+These are not HTML5 specific features, but they're very frequently tossed into the same buckets.
+
  * Canvas
+ * SVG
  * localStorage
  * File System API
  * Web Sockets API
  * Geolocation
  * Full Screen API
+ * WebGL
  * Navigation History (pushState) API
  * Audio, Video, etc.
  * Offline Application Cache
@@ -33,8 +39,8 @@ And from (formerly) Isobar's own Rob Larsen:
 
 ## Browser Support
 
-http://caniuse.com/
-http://html5please.com/
+ * [Can I Use ... ?](http://caniuse.com/)
+ * [HTML5 Please](http://html5please.com/)
 
 ## Some HTML5-related Links
 
