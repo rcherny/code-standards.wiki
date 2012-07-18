@@ -1,6 +1,6 @@
 # Useful Front End Engineering Resources
 
-A broad, and (hopefully evolving) set of useful links and general information regarding Front End Engineering (F2E) at Roundarch Isobar. We are looking into some ways to better maintain a list such as this in the near future.
+A broad, and (hopefully evolving) set of general information regarding Front End Engineering (F2E) at Roundarch Isobar. We are looking into some ways to better maintain a list such as this in the near future.
 
 > Some of this may end up referenced in the next generation version of our coding guidelines (TBD).
 
