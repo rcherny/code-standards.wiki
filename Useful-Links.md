@@ -4,7 +4,7 @@ A broad, and (hopefully evolving - actually looking at some ways to better maint
 
 # HTML5
 
-"HTML5" is a highly misused term. There is the marketing angle and the technical angle. People and organizations say that they want "HTML5" but sometimes have no idea what they mean, or that what they really mean is that they want new technologies based on HTML5, CSS3, and related technologies, typically being made available via new JavaScript API's. 
+"HTML5" is a highly misused term. There is the marketing angle and the technical angle. People and organizations say that they want "HTML5" but sometimes have no idea what they mean, or that what they really mean is that they want new features based on HTML5, CSS3, and related technologies, typically being made available via new JavaScript API's. 
 
 Call it the HTML5 family, whatever you want to call it, it's the stuff driving the new wave of browser-based innovation coming from Mozilla, Google, Apple, Opera, and yes, even Microsoft (IE10 is going to support HTML5 and it's related technology in very compelling ways).
 
@@ -36,11 +36,9 @@ These are not HTML5 specific features, but they're very frequently tossed into t
  * Audio, Video, etc.
  * Offline Application Cache
  * Web Workers (threaded JavaScript)
-
-## Browser Support
-
- * [Can I Use ... ?](http://caniuse.com/)
- * [HTML5 Please](http://html5please.com/)
+ * Web Fonts / Font Embedding
+ * CSS Transitions
+ * CSS Transforms
 
 ## Some HTML5-related Links
 
@@ -54,6 +52,11 @@ Additional links that are resources and learning references:
  * [Developing HTML5 for a Cross Browser World - Presentation](http://dl.dropbox.com/u/39519/talks/html5-londonjs/index.html#slide1)
  * [HTML5 Infographic](http://www.focus.com/images/view/11905/)
  * [Mozilla's HTML5 Documentation](https://developer.mozilla.org/en/HTML/HTML5)
+
+## Browser Support
+
+ * [Can I Use ... ?](http://caniuse.com/)
+ * [HTML5 Please](http://html5please.com/)
 
 ## Progressive Techniques, Polyfils, Libraries, etc.
 
@@ -91,7 +94,7 @@ Additional links that are resources and learning references:
 
 # JavaScript
 
-Effectively the modern "HTML5" related family of technologies and substantial attention over the last half-dozen years on Ajax has allowed the JavaScript development in the "wild" grow up and mature significantly.
+Effectively the modern "HTML5" related family of technologies and substantial attention over the last half-dozen years to Ajax has allowed JavaScript development in the "wild" grow up and mature significantly. We are not talking about copy and past scripts any longer. Anyone who just drops scripts inline into the global scope **is doing it wrong**.
 
 ## JavaScript Coding Links
 
@@ -101,6 +104,10 @@ Effectively the modern "HTML5" related family of technologies and substantial at
  * [JavaScript Design Patterns Online Book](http://addyosmani.com/resources/essentialjsdesignpatterns/book/)
  * [TodoMVC Samples](http://addyosmani.github.com/todomvc/)
  * [Patterns for Large Scale JavaScript Architectures](http://addyosmani.com/largescalejavascript/)
+
+### Books
+
+More to come. Soon.
 
 ### Regarding Libraries, Frameworks, Etc.
 
