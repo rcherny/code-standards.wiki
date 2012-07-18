@@ -1,0 +1,139 @@
+A broad and (hopefully evolving - actually looking at some ways to better maintain a list such as this) set of useful links and general information regarding Front End Engineering (F2E) at Roundarch Isobar. Some of this may end up referenced in the next generation version of our coding guidelines (TBD).
+
+# HTML5
+
+"HTML5" is a highly misused term. There is the marketing angle and the technical angle. People and organizations say that they want "HTML5" but sometimes have no idea what they mean, or that what they really mean is that they want new technologies based on HTML5, CSS3, and related technologies, typically being made available via new JavaScript API's. 
+
+Call it the HTML5 family, whatever you want to call it, it's the stuff driving the new wave of browser-based innovation coming from Mozilla, Google, Apple, Opera, and yes, even Microsoft (IE10 is going to support HTML5 and it's related technology in very compelling ways).
+
+The JavaScript angle is incredibly important because as browsers JavaScript engines have gotten faster the browser manufacturers and Front End Engineers (F2E) have pushed limits and begun to exploit the API's that are available to do some amazing things.
+
+## HTML5 Really Defined
+
+This is an older article (2010) but it helps explain a lot of the confusion:
+
+ * [HTML5 Defined - Not Just Marketing](http://blog.codinginparadise.org/2010/06/html5-defined-its-not-just-marketing.html)
+
+And from (formerly) Isobar's own Rob Larsen: 
+
+ * [HTML5, CSS3, and related technologies](http://www.ibm.com/developerworks/web/library/wa-webstandards/)
+
+## Features, In General
+
+ * Canvas
+ * localStorage
+ * File System API
+ * Web Sockets API
+ * Geolocation
+ * Full Screen API
+ * Navigation History (pushState) API
+ * Audio, Video, etc.
+ * Offline Application Cache
+ * Web Workers (threaded JavaScript)
+
+## Browser Support
+
+http://caniuse.com/
+http://html5please.com/
+
+## Some HTML5-related Links
+
+Additional links that are resources and learning references:
+
+ * [The Spec: HTML5: A vocabulary and associated APIs for HTML and XHTML](http://www.w3.org/TR/html5/)
+ * [HTML5 Can Presentation](http://www.htmlfivecan.com/)
+ * [WHATWG HTML5 Notes for Developers ](http://developers.whatwg.org/)
+ * [Dive Into HTML5](http://diveintohtml5.info/)
+ * [HTML5 Rocks](http://www.html5rocks.com)
+ * [Developing HTML5 for a Cross Browser World - Presentation](http://dl.dropbox.com/u/39519/talks/html5-londonjs/index.html#slide1)
+ * [HTML5 Infographic](http://www.focus.com/images/view/11905/)
+ * [Mozilla's HTML5 Documentation](https://developer.mozilla.org/en/HTML/HTML5)
+
+## Progressive Techniques, Polyfils, Libraries, etc.
+
+ * [HTML5 Boilerplate](http://html5boilerplate.com/)
+ * [Modernizr](http://modernizr.com/)
+ * [Yepnope JS](http://yepnopejs.com/)
+ * [Twitter Bootstrap](http://twitter.github.com/bootstrap/)
+ * [HTML5 Polyfills](https://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-Browser-Polyfills)
+ * [What is a Polyfill?](http://remysharp.com/2010/10/08/what-is-a-polyfill/)
+
+## Staying Current
+
+ * [HTML5 Weekly](http://html5weekly.com/archive/)
+ * [JavaScript Weekly](http://javascriptweekly.com/archive/)
+ * [Responsive Design Weekly](http://responsivedesignweekly.com/)
+
+## Build Systems
+
+ * [Grunt: Task-based Node Build Script](https://github.com/cowboy/grunt)
+ * [HTML5 Boilerplate Node.js Build Script](https://github.com/h5bp/node-build-script)
+ * [Yeoman IO - An Opinionated Build Framework](http://yeoman.io/)
+ * [HAML - HTML Abstraction Builder](http://haml.info/)
+ * (too many to list ... more to come)
+
+# CSS3 Approaches
+
+ * [CSS Tricks](http://css-tricks.com/) especially the [Snippets](http://css-tricks.com/snippets/)
+ * [Object Oriented CSS](https://github.com/stubbornella/oocss/wiki/)
+ * [SMACSS](http://smacss.com/)
+ * [Idiomatic CSS](https://github.com/necolas/idiomatic-css/)
+ * [SASS / SCSS](http://sass-lang.com/)
+ * [LESS CSS](http://lesscss.org/)
+ * [SASS vs. LESS](http://css-tricks.com/sass-vs-less/)
+ * [CSS3 Please Syntax Generator](http://css3please.com/)
+
+# JavaScript
+
+Effectively the modern "HTML5" related family of technologies and substantial attention over the last half-dozen years on Ajax has allowed the JavaScript development in the "wild" grow up and mature significantly.
+
+## JavaScript Coding Links
+
+ * [Idiomatic JavaScript](https://github.com/rwldrn/idiomatic.js)
+ * [Google's JavaScript Style Guide](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml)
+ * [jQuery Core Style Guidelines](http://docs.jquery.com/JQuery_Core_Style_Guidelines)
+ * [JavaScript Design Patterns Online Book](http://addyosmani.com/resources/essentialjsdesignpatterns/book/)
+ * [TodoMVC Samples](http://addyosmani.github.com/todomvc/)
+ * [Patterns for Large Scale JavaScript Architectures](http://addyosmani.com/largescalejavascript/)
+
+### Regarding Libraries, Frameworks, Etc.
+
+ * [jQuery Fundamentals](http://jqfundamentals.com/)
+ * [Backbone Fundamentals](http://addyosmani.github.com/backbone-fundamentals/)
+ * [Large Scale jQuery Applications](http://addyosmani.com/blog/large-scale-jquery/)
+ * [Top 10 JavaScript MVC Frameworks Reviewed](http://codebrief.com/2012/01/the-top-10-javascript-mvc-frameworks-reviewed/)
+ * [Picking a JavaScript Template Engine](http://garann.github.com/template-chooser/)
+
+### JS Module Management
+
+ * [Writing Modular JavaScript](http://addyosmani.com/writing-modular-js/)
+ * [Require JS](http://requirejs.org/)
+ * [Common JS](http://www.commonjs.org/)
+
+### JavaScript Unit Testing
+
+More soon. Move on. Nothing to see here (actually there's plenty but ... give us time ... )
+
+# Performance Best Practices
+
+ * [Google's Front End Performance Rules](https://developers.google.com/speed/docs/best-practices/rules_intro)
+ * [Yahoo! Exceptional Performance Rules](http://developer.yahoo.com/performance/)
+ * [JavaScript Performance](https://gist.github.com/3086328)
+
+## Performance Testing Tools
+
+ * [Web Page Test.org](http://www.webpagetest.org/)
+ * [JS Perf](http://jsperf.com/)
+ * [Google Chrome Speed Tracer](https://developers.google.com/web-toolkit/speedtracer/)
+ * [DynaTrace Ajax Edition](http://www.compuware.com/application-performance-management/ajax-performance-testing.html)
+ * [YSlow!](https://addons.mozilla.org/en-us/firefox/addon/yslow/)
+ * [Measuring Page Load Speed With Navigation Timing](http://www.html5rocks.com/en/tutorials/webperformance/basics/)
+
+## Mobile and Handheld Development
+
+This is a whole other topic with much to say. Suffice to say, if you're doing a major site or application doing any of the above, and you're not thinking about Mobile First, then you're doing it wrong.
+ 
+ * [Responsive Web Design: The Book](http://www.abookapart.com/products/responsive-web-design/)
+ * [Media Queries](http://mediaqueri.es/)
+
+More to come. Really. Stay tuned.
