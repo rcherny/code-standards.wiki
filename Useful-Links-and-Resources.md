@@ -67,7 +67,7 @@ Additional links that are resources and learning references:
 Choices pertaining to browser support and more modern front end development are sometimes tough based on the target audience. Before a project starts, it will be critical to understand several things:
 
  * What browser versions and users are critical for the business audience?
- * If users of "older browsers" will be given the full experience, or a gracefully degraded experience that either reduces the service's functionality, or simply loses some less important design ornamentation (e.g. rounded corners, drop shadows, gradients).
+ * If users of "older browsers" will be given the full experience, or if a gracefully degraded experience that either reduces the service's functionality, or simply loses some less important design ornamentation (e.g. rounded corners, drop shadows, gradients) is OK.
 
 ### Links
 
