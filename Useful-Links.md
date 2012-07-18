@@ -6,9 +6,14 @@ A broad, and (hopefully evolving) set of useful links and general information re
 
 # HTML5
 
-"HTML5" is a highly misused term. There is the marketing angle and the technical angle. People and organizations say that they want "HTML5" but sometimes have no idea what they mean, or that what they really mean is that they want new features based on HTML5, CSS3, and related technologies, typically being made available via new JavaScript API's. 
+"HTML5" is a highly misused term. There is the marketing angle and the technical angle. People and organizations say that they want "HTML5" but sometimes have no idea what they mean, or that what they really mean is that they want new features based on:
 
-Call it the HTML5 family, whatever you want to call it, it's the stuff driving the new wave of browser-based innovation coming from Mozilla, Google, Apple, Opera, and yes, even Microsoft (IE10 is going to support HTML5 and it's related technology in very compelling ways).
+ * HTML5 Specs
+ * HTML5-related Specs
+ * CSS3
+ * Techniques being made available in modern browsers via new JavaScript API's
+
+Call it the HTML5 family, whatever you want to call it, it's the stuff driving the new wave of browser-based innovation coming from Mozilla, Google, Apple, Opera, and yes, even Microsoft (IE10 is going to support HTML5-related technology in some compelling ways).
 
 The JavaScript (JS) angle is incredibly important because as browsers JavaScript engines have gotten faster the browser manufacturers and Front End Engineers (F2E) have pushed limits and begun to exploit the API's that are available to do some amazing things. Please see the JS section below.
 
@@ -56,6 +61,13 @@ Additional links that are resources and learning references:
  * [Mozilla's HTML5 Documentation](https://developer.mozilla.org/en/HTML/HTML5)
 
 ## Browser Support
+
+Choices pertaining to browser support and more modern front end development are sometimes tough based on the target audience. Before a project starts, it will be critical to understand several things:
+
+ * What browser versions and users are critical for the business audience?
+ * If users of "older browsers" will be given the full experience, or a gracefully degraded experience that either reduces the service's functionality, or simply loses some less important design ornamentation (e.g. rounded corners, drop shadows, gradients).
+
+### Links
 
  * [Can I Use ... ?](http://caniuse.com/)
  * [HTML5 Please](http://html5please.com/)
