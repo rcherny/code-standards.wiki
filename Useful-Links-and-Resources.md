@@ -88,6 +88,7 @@ Choices pertaining to browser support and more modern front end development are 
  * [HTML5 Weekly](http://html5weekly.com/archive/)
  * [JavaScript Weekly](http://javascriptweekly.com/archive/)
  * [Responsive Design Weekly](http://responsivedesignweekly.com/)
+ * [Move the Web Forward](http://movethewebforward.org/)
 
 ## Build Systems
 
@@ -100,6 +101,7 @@ Choices pertaining to browser support and more modern front end development are 
 # CSS3 Approaches
 
  * [CSS Tricks](http://css-tricks.com/) especially the [Snippets](http://css-tricks.com/snippets/)
+ * [CSS Deck](http://cssdeck.com)
  * [Object Oriented CSS](https://github.com/stubbornella/oocss/wiki/)
  * [SMACSS](http://smacss.com/)
  * [Idiomatic CSS](https://github.com/necolas/idiomatic-css/)
