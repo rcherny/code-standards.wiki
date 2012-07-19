@@ -100,6 +100,7 @@ Choices pertaining to browser support and more modern front end development are 
 
 # CSS3 Approaches
 
+ * [Google HTML and CSS Style Guide](http://google-styleguide.googlecode.com/svn/trunk/htmlcssguide.xml)
  * [CSS Tricks](http://css-tricks.com/) especially the [Snippets](http://css-tricks.com/snippets/)
  * [CSS Deck](http://cssdeck.com)
  * [Object Oriented CSS](https://github.com/stubbornella/oocss/wiki/)
