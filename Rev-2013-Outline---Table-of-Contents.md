@@ -1,0 +1,149 @@
+Isobar Front End Code Standards & Best Practices
+
+- General Guidelines
+  - "Address architectural thinking here"
+  - Goals
+     - Consistency
+     - Professional Standards Of Excellence
+  - Principles
+     - Pillars of Front-end Development
+     - Architectural thinking
+      - Bigger picture
+  - Getting Started
+  - Guidelines - Projects
+     - Delivery
+     - Development, Production, & Compression
+     - Project Knowledge Transfer
+        - Readability
+        - Comments
+        - Documentation
+  - Advanced Concepts
+  - Resources
+- Markup - HTML
+  - Goals
+  - Principles
+     - Professional Considerations
+  - Getting Started
+     - Templates 
+     - Frameworks
+  - Guidelines - General Markup
+     - HTML5 
+        - Doctype
+        - HTML5 Tags
+        - Character Encoding
+        - Validation
+     - General Markup bullets
+     - Tags
+        - Optional
+        - Self-closing
+     - Attributes
+        - Quoted
+        - Extending HTML5
+           - Data attributes, etc
+  - Advanced Concepts
+     - Templates
+     - Break down (CMS, templates, re-use)
+  - Resources
+- Style - Cascading Style Sheets (CSS)
+  - Goals
+  - Principles
+     - General coding principles
+        - Customization / Maintainabilty
+        - Components / Modules / OOCSS
+  - Getting Started
+     - Classes vs. IDs
+     - Naming Conventions for Selectors
+     - Grids
+     - Frameworks
+  - Guidelines - CSS 
+     - CSS Formatting
+       - Alphabetizing
+     - Selectors
+       - Psuedo Selectors
+       - Combinators & Attribute Selectors
+       - Specificity
+     - Pixels vs EMs
+     - Shorthand
+     - Images
+     - General Text and Font Styling
+       - Headings
+       - Links
+       - Web Typography "Deprecated to wiki"
+         - @font-face
+         - ...
+         - Cross-Browser Compatibility
+         - Prevent Compatibility Mode
+  - Advanced Concepts
+     - Compatibility
+     - Internet Explorer Bugs
+     - Use CSS3
+     - Color Management
+  - Resources
+     - CSS Box Model
+     - CSS Validation
+- Behavior - JavaScript
+  - Goals
+  - Principles
+  - Getting Started
+     - JavaScript Libraries
+  - Guidelines - JavaScript Code
+     - General Coding Principles
+     - Variables, ID, & Class
+     - plugins and script.js
+     - White-space
+     - Event Delegation
+  - Advanced Concepts
+     - Debugging
+     - Patterns for Better JavaScript
+     - Unit Testing
+     - Node.js
+  - Resources
+     - Free Books
+     - Paid Books
+     - Docs
+- Responsive Web Design
+  - Get notes from nring
+  - Goals
+  - Principles
+  - Getting Started
+  - Guidelines
+  - Advanced Concepts
+  - Resources
+- Performance
+  - Goals
+  - Principles
+  - Getting Started
+     - Image Formats
+     - Optimize Delivery of CSS and JavaScript
+     - Caching
+  - Guidelines
+     - Leverage CSS Sprites
+     - Cross-browser Performance Strategy
+     - Optimize JavaScript Execution
+     - Avoid IFRAMEs
+  - Advanced Concepts
+     - Other Optimizations
+       - Shard Resources Accross Domains
+       - 3rd Party Integration
+     - Client-Side Optimization
+       - DevTools
+          - Audit
+          - Profiler
+       - Firebug
+       - DOM Updates / Layout / Reflow
+       - Events
+       - Charles
+       - Fiddler
+  - Resources
+     - PageSpeed
+     - YSlow
+- Appendix
+  - Browser Testing and Support
+     - Be sure to Include mobile
+     - Native
+     - Virtual
+     - Devices
+  - Revision History
+     - Platform Migration
+     - Build Rebuild
+     - Rewrite
