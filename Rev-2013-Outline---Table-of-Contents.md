@@ -28,7 +28,7 @@ Base outline:
      - Readability
      - Comments
   - Next Steps
-       - Documentation
+     - Documentation
   - Resources
 
 ## Markup - HTML
@@ -57,6 +57,7 @@ Base outline:
      - Templates
      - Break down (CMS, templates, re-use)
   - Resources
+     - Link to wiki...
 
 ## Style - Cascading Style Sheets (CSS)
   - Goals
@@ -86,6 +87,7 @@ Base outline:
      - Use CSS3
      - Color Management
   - Resources
+     - Link to wiki...
 
 ## Behavior - JavaScript
   - Goals
@@ -103,10 +105,7 @@ Base outline:
      - Unit Testing
      - Node.js
   - Resources
-     - Free Books
-     - Paid Books
-     - Docs
-     - link to wiki...
+     - Link to wiki...
  
 ## Responsive Web Design
  Get notes from nring
@@ -115,6 +114,7 @@ Base outline:
   - Standards
   - Next Steps
   - Resources
+     - Link to wiki...
 
 ## Performance
   - Goals
@@ -141,8 +141,7 @@ Base outline:
        - Charles
        - Fiddler
   - Resources
-     - PageSpeed
-     - YSlow
+     - Link to wiki...
 
 ## Appendix
   - Browser Testing and Support
