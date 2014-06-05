@@ -18,7 +18,7 @@ Base outline:
      - Professional standards
      - Pillars of Front-end Development
      - Architectural thinking
-  -  Getting Started
+  - Getting Started
      - Identify Deliverables
      - Development vs Production
      - Browser and device requirements  
