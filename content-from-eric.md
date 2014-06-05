@@ -29,29 +29,37 @@ HTML markup defines the content of a document and gives it a rudimentary structu
 
 We always include a proper doctype to trigger standards mode. Omitting the doctype triggers quirks mode and should always be avoided. The HTML5 doctype is simple and easy to remember.
 
-<pre class="code">&lt;!doctype html&gt;</pre>
+```
+<!doctype html>
+```
 
 ### Character Encoding
 
 All markup should be delivered as UTF-8, since it has the best support for internationalization. The character encoding should be designated in both the HTTP header and the head of the document via a meta tag. If the server happens to omit the HTTP header, the browser takes a guess at the character encoding and begins parsing the markup, throwing away all that work and starting over if it encounters the meta tag and its guess was incorrect. Because of this, as a best practice, we always put the meta tag as early in the <span class="code">&lt;head&gt;</span> tag as possible.
 
-<pre class="code">&lt;meta charset=&quot;UTF-8&quot;&gt;</pre>
+```
+<meta charset="UTF-8">
+```
 
 ### Attribute Values
 
 We use quotes to surround all attribute values in HTML, despite quotes being optional in HTML5. This maintains consistency between attribute values that contain whitespace and those that don't.
 
-<pre class="code">&lt;form class=&quot;registration module clearfix&quot; action=&quot;/register&quot; method=&quot;POST&quot;&gt;</pre>
+```
+<form class="registration module clearfix" action="/register" method="POST">
+```
 
 ### IDs vs. Classes
 
 HTML elements can be identified by using the <span class="code">id</span> and <span class="code">class</span> attributes. An ID is a unique identifier for that particular element; no other element on the page should use the same ID. This uniqueness allows <span class="code">&lt;label&gt;</span> elements to associate themselves with a particular input and URLs to jump to a particular scroll position on a page. Classes are not unique. The same class can be used on multiple elements within a page, and a single element can have more than one class.
 
-<pre>&lt;ul id=&quot;categories&quot;&gt;
-&lt;li class=&quot;category&quot;&gt;Jackets&lt;/li&gt;
-&lt;li class=&quot;category&quot;&gt;Accessories&lt;/li&gt;
-&lt;li class=&quot;category&quot;&gt;Shoes&lt;/li&gt;
-&lt;/ul&gt;</pre>
+```
+<ul id="categories">
+    <li class="category">Jackets</li>
+    <li class="category">Accessories</li>
+    <li class="category">Shoes</li>
+</ul>
+```
 
 When coming up with names for an ID or class, we use semantic names like &quot;secondary-nav&quot; or &quot;primary-button&quot; that describe what the element is, rather than names like &quot;left-nav&quot; or &quot;blue-button&quot; that describe what the element looks like, which can change over time. We also use lowercase names with hyphens separating words as opposed to camelCase or underscores. This matches the lowercase nature of HTML5 as well as the naming scheme for <span class="code">data-xxx</span> attributes.
 
@@ -59,11 +67,13 @@ When coming up with names for an ID or class, we use semantic names like &quot;s
 
 To provide additional semantic value to our documents, we make use of HTML5 elements such as <span class="code">&lt;header&gt;</span>, <span class="code">&lt;article&gt;</span>, and <span class="code">&lt;section&gt;</span> where appropriate. However, in order to ensure that our HTML is as backwards-compatible as possible, we do not apply IDs or classes to them, since older browsers do not understand these elements by default and will not apply styling to them.
 
-<pre>&lt;header&gt;
-&lt;div class=&quot;site-header&quot;&gt;
-...
-&lt;/div&gt;
-&lt;/header&gt;</pre>
+```
+<header>
+    <div class="site-header">
+        ...
+    </div>
+</header>
+```
 
 ### Anchors
 
@@ -83,29 +93,30 @@ Tables should not be used for page layout; only use them when you need to displa
 
 The <span class="code">&lt;caption&gt;</span> element is the recommended way to describe a table for both sighted and sight-impaired users, though this can also be done less semantically in the normal page text around the table. We use the <span class="code">&lt;thead&gt;</span> and <span class="code">&lt;tbody&gt;</span> elements to denote which row contains column headers so when a user prints the website and the table runs onto another page, browsers can display the <span class="code">&lt;thead&gt;</span> on each page for easier readability. Remember to use the <span class="code">scope</span> attribute on the <span class="code">&lt;th&gt;</span> element to indicate whether the header applies to the row or column.
 
-<pre class="code">&lt;table&gt;
-&lt;caption&gt;First two U.S. presidents&lt;/caption&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th scope=&quot;col&quot;&gt;Name&lt;/th&gt;
-&lt;th scope=&quot;col&quot;&gt;Took office&lt;/th&gt;
-&lt;th scope=&quot;col&quot;&gt;Party&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;George Washington&lt;/td&gt;
-&lt;td&gt;April 30, 1789&lt;/td&gt;
-&lt;td&gt;n/a&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;John Adams&lt;/td&gt;
-&lt;td&gt;March 4, 1797&lt;/td&gt;
-&lt;td&gt;Federalist&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-</pre>
+```
+<table>
+    <caption>First two U.S. presidents</caption>
+    <thead>
+        <tr>
+            <th scope="col">Name</th>
+            <th scope="col">Took office</th>
+            <th scope="col">Party</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>George Washington</td>
+            <td>April 30, 1789</td>
+            <td>n/a</td>
+        </tr>
+        <tr>
+            <td>John Adams</td>
+            <td>March 4, 1797</td>
+            <td>Federalist</td>
+        </tr>
+    </tbody>
+</table>
+```
 
 ### Forms
 
@@ -115,8 +126,10 @@ For both semantic and functional reasons, we make full use of the <span class="c
 
 All input fields should be associated with a <span class="code">&lt;label&gt;</span> element. The <span class="code">for</span> attribute of the <span class="code">&lt;label&gt;</span> element should contain the ID of the corresponding input field. This means the input field will receive focus when a user clicks the label and also enables screen readers for sight-impaired users to read out an appropriate description of the input field.
 
-<pre class="code">&lt;label for=&quot;home-address&quot;&gt;Home Address&lt;/label&gt;
-&lt;input id=&quot;home-address&quot; type=&quot;text&quot; /&gt;</pre>
+```
+<label for="home-address">Home Address</label>
+<input id="home-address" type="text" />
+```
 </section>
 
 <section>
@@ -128,7 +141,9 @@ CSS is where the visual presentation logic of a website belongs. Well-written CS
 
 Use the <span class="code">&lt;link&gt;</span> tag to include all your stylesheets in the <span class="code">&lt;head&gt;</span> of the document. For optimal page performance, concatenate your CSS into as few files as possible and do not use the <span class="code">@import</span> command to include other stylesheets, as this will fire an additional HTTP request and block page rendering until its completion.
 
-<pre class="code">&lt;link rel=&quot;stylesheet&quot; type=&quot;text/css&quot; href=&quot;main.css&quot; /&gt;</pre>
+```
+<link rel="stylesheet" type="text/css" href="main.css" />
+```
 
 ### Inline Styling
 
@@ -138,17 +153,18 @@ Do not put styling information into your HTML markup directly, either with the <
 
 We put each selector on its own line and each property on its own line for easy readability and so version control systems can clearly show which parts have changed. The attributes within a selector should be alphabetized for easy scanning and so that compression algorithms like gzip have a greater chance of finding repeatable patterns.
 
-<pre>#content {
-margin-left: -2%;
+```
+#content {
+    margin-left: -2%;
 }
 .most-popular,
 .my-favorites,
 .twitter-feed {
-float: left;
-padding-left: 2%;
-width: 33.3333333%;
+    float: left;
+    padding-left: 2%;
+    width: 33.3333333%;
 }
-</pre>
+```
 
 We do not indent child styles underneath their parent styles for a few reasons. When scanning through a CSS file to locate media queries, we generally look for indented styles, so indenting selectors that are not within a media query causes confusion. It also hinders maintainability. HTML and CSS structure can change frequently over the course of a project, quickly rendering obsolete the parent-child relationship the indentation used to represent. And the more levels of indentation there are, the harder it is to update.
 
@@ -156,11 +172,13 @@ We do not indent child styles underneath their parent styles for a few reasons. 
 
 To simplify CSS authoring, we set the <span class="code">box-sizing</span> attribute to <span class="code">border-box</span> for all page elements. This enables us to use round numbers for width like 50% and then apply a padding or border to that same element without needing to (1) adjust the width accordingly using calc (since borders use pixels rather than percents) or (2) create an element inside it to take the padding and border. This is the only case where we use the inefficient universal selector (<span class="code">*</span>).
 
-<pre>* {
--moz-box-sizing: border-box;
--webkit-box-sizing: border-box;
-box-sizing: border-box;
-}</pre>
+```
+* {
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+}
+```
 
 ### Specificity
 
@@ -168,7 +186,8 @@ CSS is most efficient when its selectors are [extremely specific with limited DO
 
 The descendant selector (the space character) is the most expensive selector in CSS. The child selector (the &quot;<span class="code">&gt;</span>&quot; character) is also expensive, especially when the rules are tag names rather than classes or IDs. Avoid both. Try applying a class to the element you want to target instead.
 
-<pre>/* BAD */
+```
+/* BAD */
 button#back-button { ... }
 .popular ul li a { ... }
 .popular > ul > li > a { ... }
@@ -177,7 +196,7 @@ button#back-button { ... }
 #back-button { ... }
 .popular-link { ... }
 .popular-link { ... }
-</pre>
+```
 
 Avoid using the <span class="code">!important</span> keyword. Treat it like the nuclear option, only to be used in the most extreme of cases. There is usually another way to achieve the same goal without causing headaches for developers in the future who are either trying to debug a styling issue or trying to use normal specificity to override a style for a particular element only to find that they can't.
 
@@ -190,32 +209,40 @@ Avoid using the <span class="code">!important</span> keyword. Treat it like the 
 
 Use the <span class="code">&lt;script&gt;</span> tag to include your JavaScript files at the bottom of your HTML document just before the closing <span class="code">&lt;/body&gt;</span> tag. For optimal page performance, concatenate your JavaScript into as few files as possible.
 
-<pre>&lt;script type=&quot;text/javascript&quot; src=&quot;main.js&quot;&gt;&lt;/script&gt;</pre>
+```
+<script type="text/javascript" src="main.js"></script>
+```
 
 ### Formatting
 
 The use of whitespace should follow long-standing English writing conventions. Specifically, each comma and colon (and semi-colons that don't end a line) should be followed by a single space. Binary and ternary operators should have a single space on each side. There should be no space characters between parentheses and their contents. Opening braces should appear on the same line as their preceding argument.
 
-<pre>for (var i = 0, len = arr.length; i < len; i++) {
-// do something
-}</pre>
+```
+for (var i = 0, len = arr.length; i < len; i++) {
+    // do something
+}
+```
 
 To maximize readability without worrying about which boolean operators bind more tightly than others, each segment of a boolean expression should be enclosed in parentheses.
 
-<pre>if ((allowUpdate) && ((user.isAdmin) || (user.role === item.owner))) {
-// do something
-}</pre>
+```
+if ((allowUpdate) && ((user.isAdmin) || (user.role === item.owner))) {
+    // do something
+}
+```
 
 ### Variable Declaration
 
 To avoid confusion between global and local variables, we declare each variable on its own line with the <span class="code">var</span> keyword. We do not use a single <span class="code">var</span> keyword and then chain several variable declarations onto it separated by a comma.
 
-<pre>var min = parseInt($(this).attr('data-min'), 10);
-var max = parseInt($(this).attr('data-max'), 10);
-var </pre>
+```
+var currentVal = $(this).val();
+var min = parseInt($(this).attr('min'), 10);
+var max = parseInt($(this).attr('max'), 10);
+```
 
 ### Feature Detection
 
 Always test for the existence of a browser API, function, or object property before you use it, and make sure the user experience is still functional (to the extent possible) if it's not found. We rely on JavaScript-based feature detection rather than server-side device detection because it's more robust, easily maintained, and future-proof.
 
-</section> ar
+</section>
