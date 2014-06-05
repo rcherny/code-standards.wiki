@@ -1,38 +1,51 @@
-Isobar Front End Code Standards & Best Practices
+# Isobar Front End Code Standards & Best Practices
 
-- General Guidelines
-  - "Address architectural thinking here"
+Every section to be broken down in the same way so that information may easily be located. 
+
+Base outline:
+
+  - Goals
+  - Getting Started
+  - Standards
+  - Next Steps
+  - Resources
+
+# Table of Contents
+
+## General
   - Goals
      - Consistency
-     - Professional Standards Of Excellence
-  - Principles
+     - Professional standards
      - Pillars of Front-end Development
      - Architectural thinking
-      - Bigger picture
-  - Getting Started
-  - Guidelines - Projects
-     - Delivery
-     - Development, Production, & Compression
-     - Project Knowledge Transfer
-        - Readability
-        - Comments
-        - Documentation
-  - Advanced Concepts
+  -  Getting Started
+     - Identify Deliverables
+     - Development vs Production
+     - Browser and device requirements  
+  - Standards
+     - Compression
+     - Maintainabilty
+     - Readability
+     - Comments
+  - Next Steps
+       - Documentation
   - Resources
-- Markup - HTML
+
+## Markup - HTML
   - Goals
-  - Principles
-     - Professional Considerations
+     - Consistency
+     - Semantic Markup
+     - Validation
   - Getting Started
      - Templates 
      - Frameworks
-  - Guidelines - General Markup
+  - Standards
      - HTML5 
         - Doctype
         - HTML5 Tags
         - Character Encoding
         - Validation
-     - General Markup bullets
+     - General Markup
      - Tags
         - Optional
         - Self-closing
@@ -40,59 +53,51 @@ Isobar Front End Code Standards & Best Practices
         - Quoted
         - Extending HTML5
            - Data attributes, etc
-  - Advanced Concepts
+  - Next Steps
      - Templates
      - Break down (CMS, templates, re-use)
   - Resources
-- Style - Cascading Style Sheets (CSS)
+
+## Style - Cascading Style Sheets (CSS)
   - Goals
-  - Principles
      - General coding principles
         - Customization / Maintainabilty
         - Components / Modules / OOCSS
   - Getting Started
-     - Classes vs. IDs
-     - Naming Conventions for Selectors
      - Grids
      - Frameworks
-  - Guidelines - CSS 
+  - Standards
+     - Classes vs. IDs
+     - Naming Conventions for Selectors
      - CSS Formatting
        - Alphabetizing
      - Selectors
        - Psuedo Selectors
        - Combinators & Attribute Selectors
        - Specificity
-     - Pixels vs EMs
+     - Pixels vs EMs vs REMs
      - Shorthand
      - Images
      - General Text and Font Styling
        - Headings
-       - Links
-       - Web Typography "Deprecated to wiki"
-         - @font-face
-         - ...
-         - Cross-Browser Compatibility
-         - Prevent Compatibility Mode
-  - Advanced Concepts
+  - Next Steps
      - Compatibility
      - Internet Explorer Bugs
      - Use CSS3
      - Color Management
   - Resources
-     - CSS Box Model
-     - CSS Validation
-- Behavior - JavaScript
+
+## Behavior - JavaScript
   - Goals
-  - Principles
   - Getting Started
      - JavaScript Libraries
-  - Guidelines - JavaScript Code
+  - Standards
      - General Coding Principles
      - Variables, ID, & Class
      - plugins and script.js
      - White-space
      - Event Delegation
-  - Advanced Concepts
+  - Next Steps
      - Debugging
      - Patterns for Better JavaScript
      - Unit Testing
@@ -101,27 +106,28 @@ Isobar Front End Code Standards & Best Practices
      - Free Books
      - Paid Books
      - Docs
-- Responsive Web Design
-  - Get notes from nring
+     - link to wiki...
+ 
+## Responsive Web Design
+ Get notes from nring
   - Goals
-  - Principles
   - Getting Started
-  - Guidelines
-  - Advanced Concepts
+  - Standards
+  - Next Steps
   - Resources
-- Performance
+
+## Performance
   - Goals
-  - Principles
   - Getting Started
      - Image Formats
-     - Optimize Delivery of CSS and JavaScript
+     - Optimize Delivery of CSS / JS
      - Caching
-  - Guidelines
+  - Standards
      - Leverage CSS Sprites
      - Cross-browser Performance Strategy
      - Optimize JavaScript Execution
      - Avoid IFRAMEs
-  - Advanced Concepts
+  - Next Steps
      - Other Optimizations
        - Shard Resources Accross Domains
        - 3rd Party Integration
@@ -137,13 +143,11 @@ Isobar Front End Code Standards & Best Practices
   - Resources
      - PageSpeed
      - YSlow
-- Appendix
+
+## Appendix
   - Browser Testing and Support
      - Be sure to Include mobile
      - Native
      - Virtual
-     - Devices
-  - Revision History
-     - Platform Migration
-     - Build Rebuild
-     - Rewrite
+
+
