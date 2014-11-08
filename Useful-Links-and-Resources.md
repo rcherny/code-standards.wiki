@@ -2,7 +2,7 @@
 
 A broad, and (hopefully evolving) set of general information regarding Front End Engineering (F2E) at Roundarch Isobar. We are looking into some ways to better maintain a list such as this in the near future.
 
-> Some of this may end up referenced in the next generation version of our coding guidelines (TBD). Please see [Standards.Next](https://github.com/isobar-idev/code-standards/milestones/Standards.Next).
+> Some of this may end up referenced in the next generation version of our coding guidelines (TBD). Please see [Standards.Next](https://github.com/isobar-idev/code-standards/wiki/Standards.Next-%7C-Master.Next-Roadmap).
 
 Please contact us for corrections or additions.
 
