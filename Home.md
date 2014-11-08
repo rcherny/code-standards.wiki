@@ -1,1 +1,1 @@
-Hi, welcome to the Isobar Code Standards wiki!
+More to come. For now please see the [Standards.Next wiki roadmap](https://github.com/isobar-idev/code-standards/wiki/Standards.Next-%7C-Master.Next-Roadmap) page.
