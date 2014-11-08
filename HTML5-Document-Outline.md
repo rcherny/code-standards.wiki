@@ -1,3 +1,7 @@
+# Deprecated. 
+
+Please see [Standards.Next roadmap](https://github.com/isobar-idev/code-standards/wiki/Standards.Next-%7C-Master.Next-Roadmap).
+
 ## Update (June 2012)
 
     **Just a quick note that this is a small bit out of date. Stay tuned for updates.**
