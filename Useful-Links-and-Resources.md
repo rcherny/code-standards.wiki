@@ -15,7 +15,7 @@ Please contact us for corrections or additions.
  * CSS3
  * Techniques being made available in modern browsers via new JavaScript API's
 
-Call it the HTML5 family, whatever you want to call it, it's the stuff driving the new wave of browser-based innovation coming from Mozilla, Google, Apple, Opera, and yes, even Microsoft (IE10 is going to support HTML5-related technology in some compelling ways).
+Call it the HTML5 family, whatever you want to call it, it's the stuff driving the new wave of browser-based innovation coming from Mozilla, Google, Apple, Opera, and yes, even Microsoft (IE10+ supports HTML5-related technology in some compelling ways).
 
 The JavaScript (JS) angle is incredibly important because as browser's JavaScript engines have gotten faster the browser manufacturers and Front End Engineers have pushed limits and begun to exploit the API's that are available to do some amazing things. Please see the JS section below.
 
