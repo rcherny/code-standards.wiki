@@ -6,6 +6,39 @@ A broad, and (hopefully evolving) set of general information regarding Front End
 
 Please contact us for corrections or additions.
 
+# Other Standards Guidelines
+
+ - [Code Guide by @mdo](http://mdo.github.io/code-guide/)
+ - [JavaScript Style Guides and Beautifiers](http://addyosmani.com/blog/javascript-style-guides-and-beautifiers/)
+ - [Aloha Editor Guides - JavaScript](http://www.alohaeditor.org/guides/style_guide.html)
+ - [Douglas Crockford's JavaScript Conventions](http://javascript.crockford.com/code.html)
+ - [Github JS and CSS Styleguide](https://github.com/styleguide)
+     + [Github JS Styleguide](https://github.com/styleguide/javascript)
+     + [Github CSS Primer](http://primercss.io/)
+ - [Interactive Development Best Practices](http://joemorgan.github.io/Developer-Docs/)
+ - [Viget's old FED Docs](https://github.com/greypants/FED-docs/tree/patch-1)
+ - [FF0000 (red) Front-end Development Guides](http://ff0000.github.io/Front-End-Development-Guidelines/)
+ - [Starbucks Style Guide](http://www.starbucks.com/static/reference/styleguide/)
+ - [Wordpress Core Contributors Guide](https://make.wordpress.org/core/handbook/about/)
+     + [WordPress Core Contributors CSS Guide](https://make.wordpress.org/core/handbook/best-practices/coding-standards/css/)
+     + [WordPress Core Contributors HTML Guide](https://make.wordpress.org/core/handbook/best-practices/coding-standards/html/)
+     + [WordPress Core Contributors JS Guide](https://make.wordpress.org/core/handbook/best-practices/coding-standards/javascript/)
+ - [CSS Tricks Style Guides](https://css-tricks.com/css-style-guides/)
+
+# Other Resources
+
+ - [JS Wiki](https://github.com/bebraw/jswiki/wiki)
+ - [Six Steps for Approaching the Next JavaScript](http://developer.telerik.com/featured/six-steps-for-approaching-the-next-javascript/)
+ - [Github Resources](http://bradfrost.com/blog/post/gitgithub-resources/)
+ - [Introduction to JSDoc](http://www.2ality.com/2011/08/jsdoc-intro.html)
+ - [BBC's Future Media Standards](http://www.bbc.co.uk/guidelines/futuremedia/technical/)
+ - [A Baseline For Front-end Developers](http://rmurphey.com/blog/2012/04/12/a-baseline-for-front-end-developers/)
+ - [Front-end Stuff](https://github.com/moklick/frontend-stuff)
+ - [Design Principles](http://principles.adactio.com/)
+ - [Filterable WCAG Reference](https://github.com/vigetlabs/interactive-wcag)
+ - [The CSS At...](https://css-tricks.com/css/)
+ - [Medium's LESS Coding Guidelines](https://gist.github.com/fat/a47b882eb5f84293c4ed)
+
 # HTML5
 
 "HTML5" is a highly misused term. There is the marketing angle and the technical angle. People and organizations say that they want "HTML5" but sometimes have no idea what they mean, or that what they really mean is that they want new features based on:
@@ -123,6 +156,7 @@ Effectively the modern "HTML5" related family of technologies and substantial at
  * [JavaScript Design Patterns Online Book](http://addyosmani.com/resources/essentialjsdesignpatterns/book/)
  * [TodoMVC Samples](http://addyosmani.github.com/todomvc/)
  * [Patterns for Large Scale JavaScript Architectures](http://addyosmani.com/largescalejavascript/)
+ * [var Statements in JavaScript](http://benalman.com/news/2012/05/multiple-var-statements-javascript/)
 
 ### Books
 
